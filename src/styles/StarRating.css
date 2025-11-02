@@ -1,0 +1,23 @@
+.star-rating {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.star {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #ccc;
+  transition: color 0.2s ease;
+}
+
+.star.selected {
+  color: #f5b301;
+}
+
+.star:hover,
+.star:focus {
+  color: #f5b301;
+  outline: none;
+}

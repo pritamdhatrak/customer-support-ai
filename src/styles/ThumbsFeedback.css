@@ -1,0 +1,29 @@
+.thumbs-feedback {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  display: flex;
+  gap: 0.25rem;
+  opacity: 0.8;
+}
+
+.thumb-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 0;
+  color: var(--text-color);
+  transition: color 0.2s ease;
+}
+
+.thumb-btn:hover,
+.thumb-btn:focus {
+  color: #6a4ef7;
+  outline: none;
+}
+
+.thumb-btn.selected {
+  color: #6a4ef7;
+  font-weight: bold;
+}
